@@ -14,6 +14,7 @@ const usersRoutes = require('./routes/users')
 const friendsRoutes = require('./routes/friends')
 const shopRoutes = require('./routes/shop')
 const leaderboardRoutes = require('./routes/leaderboard')
+const aiRoutes = require('./routes/ai')
 
 const app = express()
 const server = http.createServer(app)
@@ -32,6 +33,7 @@ app.use('/api/users', usersRoutes)
 app.use('/api/friends', friendsRoutes)
 app.use('/api/shop', shopRoutes)
 app.use('/api/leaderboard', leaderboardRoutes)
+app.use('/api/ai', aiRoutes)
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok', time: new Date().toISOString() }))
 
