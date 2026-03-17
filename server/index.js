@@ -51,7 +51,7 @@ app.use((err, req, res, next) => {
 })
 
 const PORT = process.env.PORT || (isProd ? 5000 : 3001)
-const HOST = isProd ? '0.0.0.0' : 'localhost'
+const HOST = '0.0.0.0'
 
 async function start() {
   await initDb()
